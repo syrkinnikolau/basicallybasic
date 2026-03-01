@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d0d0d">
+  <title>Dimo's Pizza – Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="menu-grid" id="menuGrid">
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- SECTION 1: PIZZA                        -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="menu-section" id="section-pizza" data-section="pizza" aria-expanded="false">
+      <button class="section-trigger" aria-controls="panel-pizza" aria-label="Open Pizza menu">
+        <span class="section-badge">PIZZA</span>
+        <span class="section-hint">tap to explore</span>
+      </button>
+
+      <div class="section-panel" id="panel-pizza" role="region" aria-label="Pizza Menu">
+        <div class="panel-inner">
+          <button class="close-btn" aria-label="Close Pizza menu">&#x2715;</button>
+          <div class="panel-header">
+            <span class="panel-badge">PIZZA</span>
+          </div>
+
+          <div class="panel-columns">
+
+            <!-- LEFT COLUMN -->
+            <div class="panel-col">
+
+              <div class="subsection">
+                <h2 class="subsection-title">STAPLES</h2>
+                <ul class="item-list">
+                  <li class="menu-item">
+                    <div class="item-main">
+                      <span class="item-name">The Mac</span>
+                      <span class="item-prices"><em>10"</em> $18 / <em>20"</em> $34</span>
+                    </div>
+                    <p class="item-desc">Mac noodles, mild cheddar, sharp white cheddar, smoked provolone, and parmesan topped with green onions on a house white sauce base.</p>
+                  </li>
+                  <li class="menu-item">
+                    <div class="item-main">
+                      <span class="item-name">BBQChickenBaconCheddarRanch</span>
+                      <span class="item-prices"><em>10"</em> $19 / <em>20"</em> $36 / <em>sl</em> $23</span>
+                    </div>
+                    <p class="item-desc">Grilled chicken and mozzarella on a house BBQ sauce base, topped with cheddar, bacon, and house ranch.</p>
+                  </li>
+                  <li class="menu-item">
+                    <div class="item-main">
+                      <span class="item-name">The Buff Chick</span>
+                      <span class="item-prices"><em>10"</em> $19 / <em>20"</em> $36</span>
+                    </div>
+                    <p class="item-desc">Fried chicken, blue cheese, and mozzarella on a house ranch base, topped with Frank's Red Hot sauce and fresh parsley.</p>
+                  </li>
+                  <li class="menu-item">
+                    <div class="item-main">
+                      <span class="item-name">Chicken 'n Waffles</span>
+                      <span class="item-prices"><em>10"</em> $19 / <em>20"</em> $36</span>
+                    </div>
+                    <p class="item-desc">Fried chicken, waffle butter, mozzarella and homemade mini waffle bites on a house white sauce base, topped with orange habanero honey.</p>
+                  </li>
+                  <li class="menu-item">
+                    <div class="item-main">
+                      <span class="item-name">Pep 2.0</span>
+                      <span class="item-prices"><em>10"</em> $19 / <em>20"</em> $36 / <em>sl</em> $23</span>
+                    </div>
+                    <p class="item-desc">Ezzo pepperoni and whipped ricotta on a marinara and mozzarella base, topped with parmesan, fresh basil and orange habanero honey.</p>
+                  </li>
+                  <li class="menu-item">
+                    <div class="item-main">
+                      <span class="item-name">White Pie</span>
+                      <span class="item-prices"><em>10"</em> $18 / <em>20"</em> $34 / <em>sl</em> $22</span>
+                    </div>
+                    <p class="item-desc">Whipped ricotta, fresh mozzarella, and homemade garlic purée on a white sauce base topped with fresh basil, parmesan, and a drizzle of olive oil.</p>
+                  </li>
+                  <li class="menu-item">
+                    <div class="item-main">
+                      <span class="item-name">Speck di Luna</span>
+                      <span class="item-prices"><em>10"</em> $20 / <em>20"</em> $36 / <em>sl</em> $24</span>
+                    </div>
+                    <p class="item-desc">Prosciutto, ricotta, and cherry peppers on a fresh mozzarella and crème fraîche base, topped with arugula, pineapple, crushed red peppers, rosemary, and olive oil.</p>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="subsection">
+                <h2 class="subsection-title">CLASSICS</h2>
+                <ul class="item-list">
+                  <li class="menu-item">
+                    <div class="item-main">
+                      <span class="item-name">Cheese</span>
+                      <span class="item-prices"><em>10"</em> $14 / <em>20"</em> $24 / <em>sl</em> $17</span>
+                    </div>
+                  </li>
+                  <li class="menu-item">
+                    <div class="item-main">
+                      <span class="item-name">Pepperoni</span>
+                      <span class="item-prices"><em>10"</em> $16 / <em>20"</em> $26 / <em>sl</em> $19</span>
+                    </div>
+                  </li>
+                  <li class="menu-item">
+                    <div class="item-main">
+                      <span class="item-name">Sausage</span>
+                      <span class="item-prices"><em>10"</em> $16 / <em>20"</em> $26 / <em>sl</em> $19</span>
+                    </div>
+                  </li>
+                  <li class="menu-item">
+                    <div class="item-main">
+                      <span class="item-name">Pep Sausage</span>
+                      <span class="item-prices"><em>10"</em> $17 / <em>20"</em> $28 / <em>sl</em> $20</span>
+                    </div>
+                  </li>
+                  <li class="menu-item">
+                    <div class="item-main">
+                      <span class="item-name">Pep 'Shroom</span>
+                      <span class="item-prices"><em>10"</em> $17 / <em>20"</em> $28 / <em>sl</em> $20</span>
+                    </div>
+                    <p class="item-desc">Ezzo pepperoni and a blend of oyster, shiitake, and cremini mushrooms on a marinara and mozzarella base.</p>
+                  </li>
+                  <li class="menu-item">
+                    <div class="item-main">
+                      <span class="item-name">Margherita</span>
+                      <span class="item-prices"><em>10"</em> $15 / <em>20"</em> $25 / <em>sl</em> $18</span>
+                    </div>
+                    <p class="item-desc">Creamy burrata cheese and fresh basil on a house marinara base.</p>
+                  </li>
+                  <li class="menu-item">
+                    <div class="item-main">
+                      <span class="item-name">Dimo Florentine</span>
+                      <span class="item-prices"><em>10"</em> $18 / <em>20"</em> $30 / <em>sl</em> $21</span>
+                    </div>
+                    <p class="item-desc">Ezzo pepperoni, sautéed tomatoes and sautéed spinach on a marinara base, topped with crumbled feta cheese.</p>
+                  </li>
+                  <li class="menu-item">
+                    <div class="item-main">
+                      <span class="item-name">The Stamets</span>
+                      <span class="item-prices"><em>10"</em> $17 / <em>20"</em> $32 / <em>sl</em> $20</span>
+                    </div>
+                    <p class="item-desc">Our house mushroom medley on a marinara and mozzarella base, topped with roasted red peppers, goat cheese, and fresh basil.</p>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="subsection">
+                <h2 class="subsection-title">SLICES</h2>
+                <div class="slices-row">
+                  <div class="slice-item">
+                    <span class="item-name">Cheese &amp; Pepperoni</span>
+                    <span class="slice-price">$5</span>
+                  </div>
+                  <div class="slice-item">
+                    <span class="item-name">All Other Slices</span>
+                    <span class="slice-price">$3.50</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subsection">
+                <h2 class="subsection-title">FLAVOR BOOSTERS</h2>
+                <ul class="booster-list">
+                  <li>House Ranch</li>
+                  <li>House Vegan Ranch</li>
+                  <li>House BBQ Sauce</li>
+                  <li>Marinara</li>
+                  <li>Parmesan</li>
+                  <li>Frank's Red Hot Sauce</li>
+                  <li>Red Pepper Flakes</li>
+                </ul>
+              </div>
+
+            </div><!-- /panel-col LEFT -->
+
+            <!-- RIGHT COLUMN -->
+            <div class="panel-col">
+
+              <div class="subsection">
+                <h2 class="subsection-title">THE SUPREMES</h2>
+                <ul class="item-list">
+                  <li class="menu-item">
+                    <div class="item-main">
+                      <span class="item-name">The Diana Ross</span>
+                      <span class="item-prices"><em>10"</em> $19 / <em>20"</em> $34 / <em>sl</em> $22</span>
+                    </div>
+                    <p class="item-desc">Our house sausage blend, bell peppers, red onions, mushrooms, black olives, and cherry peppers on a marinara and mozzarella base.</p>
+                  </li>
+                  <li class="menu-item">
+                    <div class="item-main">
+                      <span class="item-name">RIP The Mary Wilson</span>
+                      <span class="item-prices"><em>10"</em> $17 / <em>20"</em> $28 / <em>sl</em> $20</span>
+                    </div>
+                    <p class="item-desc">Bell peppers, red onions, mushrooms, black olives, and cherry peppers on a marinara and mozzarella base.</p>
+                  </li>
+                  <li class="menu-item">
+                    <div class="item-main">
+                      <span class="item-name">The Florence Ballard</span>
+                      <span class="item-prices"><em>10"</em> $16 / <em>20"</em> $30 / <em>sl</em> $20</span>
+                    </div>
+                    <p class="item-desc">Bell peppers, red onions, mushrooms, black olives, and cherry peppers on a marinara base.</p>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="subsection">
+                <h2 class="subsection-title">VEGANS</h2>
+                <ul class="item-list">
+                  <li class="menu-item" data-vegan="true">
+                    <div class="item-main">
+                      <span class="item-name">Vegan Cheese</span>
+                      <span class="item-prices"><em>10"</em> $16 / <em>20"</em> $28 / <em>sl</em> $20</span>
+                    </div>
+                    <p class="item-desc">Vegan mozzarella on a marinara base. Classic.</p>
+                  </li>
+                  <li class="menu-item" data-vegan="true">
+                    <div class="item-main">
+                      <span class="item-name">Vegan Sausage</span>
+                      <span class="item-prices"><em>10"</em> $17 / <em>20"</em> $30 / <em>sl</em> $21</span>
+                    </div>
+                    <p class="item-desc">House vegan sausage and vegan mozzarella on a marinara base.</p>
+                  </li>
+                  <li class="menu-item" data-vegan="true">
+                    <div class="item-main">
+                      <span class="item-name">Vegan Margherita</span>
+                      <span class="item-prices"><em>10"</em> $17 / <em>20"</em> $30 / <em>sl</em> $21</span>
+                    </div>
+                    <p class="item-desc">Creamy house vegan burrata and fresh basil on a house marinara base, topped with olive oil.</p>
+                  </li>
+                  <li class="menu-item" data-vegan="true">
+                    <div class="item-main">
+                      <span class="item-name">The Vegan Stamets</span>
+                      <span class="item-prices"><em>10"</em> $16 / <em>20"</em> $32 / <em>sl</em> $20</span>
+                    </div>
+                    <p class="item-desc">Our house mushroom medley on a marinara and vegan mozzarella base, topped with roasted red peppers, housemade vegan burrata, and fresh basil.</p>
+                  </li>
+                  <li class="menu-item" data-vegan="true">
+                    <div class="item-main">
+                      <span class="item-name">Vegan Dimo Florentine</span>
+                      <span class="item-prices"><em>10"</em> $18 / <em>20"</em> $34 / <em>sl</em> $22</span>
+                    </div>
+                    <p class="item-desc">Sliced baby heirloom tomatoes and sautéed spinach on a marinara base, topped with creamy house vegan burrata and Italian herbs.</p>
+                  </li>
+                  <li class="menu-item" data-vegan="true">
+                    <div class="item-main">
+                      <span class="item-name">The Vegan Mac</span>
+                      <span class="item-prices"><em>10"</em> $18 / <em>20"</em> $34</span>
+                    </div>
+                    <p class="item-desc">Housemade vegan ranch, mac noodles, vegan mozzarella, vegan cheddar, green onions.</p>
+                  </li>
+                  <li class="menu-item" data-vegan="true">
+                    <div class="item-main">
+                      <span class="item-name">Vegan BBQChickenCheddarRanch</span>
+                      <span class="item-prices"><em>10"</em> $18 / <em>20"</em> $34</span>
+                    </div>
+                    <p class="item-desc">Chicken seitan, vegan mozzarella and vegan cheddar on a house BBQ base, topped with vegan house ranch.</p>
+                  </li>
+                  <li class="menu-item" data-vegan="true">
+                    <div class="item-main">
+                      <span class="item-name">The Vegan Buff Chick</span>
+                      <span class="item-prices"><em>10"</em> $18 / <em>20"</em> $34</span>
+                    </div>
+                    <p class="item-desc">Seitan chicken and vegan mozzarella on a house vegan ranch base, topped with housemade vegan cashew blue cheese, Frank's Red Hot sauce and fresh parsley.</p>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="subsection pizza-notes">
+                <p class="pizza-note"><strong>12" pizzas</strong> feed about 1–2 people.</p>
+                <p class="pizza-note"><strong>20" pizzas</strong> feed about 3–6 people.</p>
+                <ul class="pizza-icons">
+                  <li>★ Dimo's Most Popular Pies</li>
+                  <li>✦ Vegan Options and Alternatives</li>
+                  <li>⚠ Heads up, this pie contains nuts!</li>
+                </ul>
+              </div>
+
+            </div><!-- /panel-col RIGHT -->
+
+          </div><!-- /panel-columns -->
+        </div><!-- /panel-inner -->
+      </div><!-- /section-panel -->
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- SECTION 2: ACCOMPLICES                  -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="menu-section" id="section-accomplices" data-section="accomplices" aria-expanded="false">
+      <button class="section-trigger" aria-controls="panel-accomplices" aria-label="Open Accomplices menu">
+        <span class="section-badge">ACCOMPLICES</span>
+        <span class="section-hint">tap to explore</span>
+      </button>
+
+      <div class="section-panel" id="panel-accomplices" role="region" aria-label="Accomplices Menu">
+        <div class="panel-inner">
+          <button class="close-btn" aria-label="Close Accomplices menu">&#x2715;</button>
+          <div class="panel-header">
+            <span class="panel-badge">ACCOMPLICES</span>
+          </div>
+
+          <div class="subsection">
+            <h2 class="subsection-title">SIDES AND SALADS</h2>
+            <ul class="item-list">
+              <li class="menu-item">
+                <div class="item-main">
+                  <span class="item-name">Cheesy Garlic Bread</span>
+                  <span class="item-prices">$15</span>
+                </div>
+              </li>
+              <li class="menu-item" data-vegan="true">
+                <div class="item-main">
+                  <span class="item-name">Vegan Cheesy Garlic Bread</span>
+                  <span class="item-prices">$17</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="item-main">
+                  <span class="item-name">Baked Mac N Cheese</span>
+                  <span class="item-prices">$10</span>
+                </div>
+              </li>
+              <li class="menu-item" data-vegan="true">
+                <div class="item-main">
+                  <span class="item-name">Vegan Baked Mac N Cheese</span>
+                  <span class="item-prices">$12</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="item-main">
+                  <span class="item-name">Shaved Brussel Sprouts</span>
+                  <span class="item-prices">from $9 / $14</span>
+                </div>
+                <p class="item-desc">Shaved Grand Padano cheese and fennel over shaved Brussels sprouts, garnished with roasted pepitas, dill, green onions, and parsley, and served with housemade maple sesame dijon dressing.</p>
+              </li>
+              <li class="menu-item">
+                <div class="item-main">
+                  <span class="item-name">Caesar Salad</span>
+                  <span class="item-prices">from $7 / $13</span>
+                </div>
+                <p class="item-desc">Romaine, shaved parmesan, house croutons, and caesar dressing. Hail Caesar salad!</p>
+              </li>
+              <li class="menu-item">
+                <div class="item-main">
+                  <span class="item-name">Pizza House Salad</span>
+                  <span class="item-prices">from $7 / $13</span>
+                </div>
+                <p class="item-desc">Mixed greens, cherry tomatoes, pepperoncini peppers, shaved parmesan, house croutons, and your choice of dressing.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- SECTION 3: DRINKS                       -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="menu-section" id="section-drinks" data-section="drinks" aria-expanded="false">
+      <button class="section-trigger" aria-controls="panel-drinks" aria-label="Open Drinks menu">
+        <span class="section-badge">DRINKS</span>
+        <span class="section-hint">tap to explore</span>
+      </button>
+
+      <div class="section-panel" id="panel-drinks" role="region" aria-label="Drinks Menu">
+        <div class="panel-inner">
+          <button class="close-btn" aria-label="Close Drinks menu">&#x2715;</button>
+          <div class="panel-header">
+            <span class="panel-badge">DRINKS</span>
+          </div>
+
+          <div class="subsection">
+            <h2 class="subsection-title">SOFT DRINKS</h2>
+            <p class="menu-note">Check the cooler for our soft beverage options.</p>
+          </div>
+
+          <div class="subsection">
+            <h2 class="subsection-title">WINE &amp; BEER &amp; COCKTAILS</h2>
+            <p class="menu-note">Ask your server about our house wine, draft beer, and cocktail options!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- SECTION 4: DESSERTS                     -->
+    <!-- ═══════════════════════════════════════ -->
+    <section class="menu-section" id="section-desserts" data-section="desserts" aria-expanded="false">
+      <button class="section-trigger" aria-controls="panel-desserts" aria-label="Open Desserts menu">
+        <span class="section-badge">DESSERTS</span>
+        <span class="section-hint">tap to explore</span>
+      </button>
+
+      <div class="section-panel" id="panel-desserts" role="region" aria-label="Desserts Menu">
+        <div class="panel-inner">
+          <button class="close-btn" aria-label="Close Desserts menu">&#x2715;</button>
+          <div class="panel-header">
+            <span class="panel-badge">DESSERTS</span>
+          </div>
+
+          <div class="subsection">
+            <ul class="item-list">
+              <li class="menu-item">
+                <div class="item-main">
+                  <span class="item-name">Chocolate Peanut Butter Truffles</span>
+                  <span class="item-prices">$5</span>
+                </div>
+                <p class="item-desc">Sweet chocolate and peanut butter truffles dusted with peanut butter powder. 4 per order.</p>
+              </li>
+              <li class="menu-item">
+                <div class="item-main">
+                  <span class="item-name">Housemade Brownie</span>
+                  <span class="item-prices">$3</span>
+                </div>
+              </li>
+              <li class="menu-item">
+                <div class="item-main">
+                  <span class="item-name">Rotating Tart</span>
+                  <span class="item-prices">Price Varies</span>
+                </div>
+                <p class="item-desc">Ask your server about this month's rotating tart!</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main><!-- /menu-grid -->
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- FOOTER — always visible                 -->
+  <!-- ═══════════════════════════════════════ -->
+  <footer class="site-footer">
+    <p class="footer-specials">
+      Check out our ever changing specials online or call us at
+      <a href="tel:7735254580">773 525 4580</a>
+    </p>
+    <div class="footer-logo" aria-label="Dimo's Pizza">d</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
